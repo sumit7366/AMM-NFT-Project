@@ -1,0 +1,1 @@
+Run `npm install` and `npm start`. Configure contract addresses in src/config.js or via UI.
