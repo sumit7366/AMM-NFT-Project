@@ -15,7 +15,7 @@ It demonstrates a full-stack decentralized application with smart contracts and 
 
 ---
 
-## Live Frontend
+## Live Project
 
 Access the live frontend hosted on Vercel:  
 🔗 [Live Check](https://ammnftproject-1r8ig74ow-sumit7366s-projects.vercel.app/)
@@ -123,7 +123,7 @@ For production usage, make sure to:
 
 ---
 
-**Live Frontend URL:**  
+**Live Project URL:**  
 🔗 [Live](https://ammnftproject-1r8ig74ow-sumit7366s-projects.vercel.app/)
 
 
